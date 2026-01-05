@@ -1,0 +1,69 @@
+/* The Gallery Modal (background) */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  padding-top: 5%;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgb(0, 0, 0);
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Gallery Modal Content */
+.modal-content {
+  position: relative;
+  background-color: #172a3a;
+  margin: auto;
+  padding: 20px;
+  width: fit-content;
+}
+
+.show {
+  display: block;
+}
+
+.close {
+  color: #ece2d0;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #514663;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.img-modal-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+
+#modal-img {
+  max-width: 80vw;
+  max-height: 85vh;
+}
+
+/* VIDEO MODAL */
+
+.vid-close {
+  color: #ece2d0;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.vid-close:hover,
+.vid-close:focus {
+  color: #514663;
+  text-decoration: none;
+  cursor: pointer;
+}
